@@ -12,7 +12,7 @@ potential:   High. Every BOQ, 4D and 5D number for RCC rests on the volume of ea
                later as "the model gives more concrete than the pour record" (see Pour Proof, Steel Ledger) or as a
                tender the client calls padded. Every other check in the bank (Ratio Radar, Number Proof, Measure
                Right, Bid Mirror) takes the element volumes as given; none finds the shared space itself.
-               I searched the 177 ideas in this folder by keyword (overlap, join, double count): no idea builds the
+               I searched the 176 ideas in this folder (before this one) by keyword (overlap, join, double count): no idea builds the
                overlap check. Checked by search, not by reading every file.
              - It hits more models than Revit-only teams expect. Revit's own joins cut one element by another when
                the user has joined them (and only then); IFC from other tools, from ETABS-derived models and from
